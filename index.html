@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Satyam Gupta, Solutions Architect for AI and ML</title>
+<meta name="description" content="Tour a 3D city of the AI systems Satyam Gupta has designed and built: agentic AI, RAG, document intelligence and cloud architecture.">
+<meta property="og:title" content="Satyam Gupta, Solutions Architect for AI and ML">
+<meta property="og:description" content="Tour a 3D city of the AI systems he has designed and built.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://satyambasil18.github.io/">
+<meta property="og:image" content="https://satyambasil18.github.io/img/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1747b8">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/overpass-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="modulepreload" href="vendor/three.min.js">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-talk" viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12h5"/></symbol>
+  <symbol id="i-plan" viewBox="0 0 24 24"><path d="M3 4h18v16H3z"/><path d="M3 10h8v10M11 14h10M15 4v5"/></symbol>
+  <symbol id="i-price" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path d="M5 11h14v10H5z"/><path d="M8 11V7a4 4 0 0 1 8 0v4M12 15v2"/></symbol>
+  <symbol id="i-van" viewBox="0 0 24 24"><path d="M2 6h12v11H2zM14 10h4l4 4v3h-8z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+</svg>
+
+<a class="skip" href="#studio">Skip to the work</a>
+<canvas id="city" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="name" href="#start">Satyam Gupta</a>
+  <nav aria-label="Profiles">
+    <a href="https://www.linkedin.com/in/satyam-gupta-930582137/">LinkedIn</a>
+    <a href="https://github.com/satyambasil18">GitHub</a>
+    <button type="button" class="btn needs-city" data-drive><svg><use href="#i-van"/></svg>Drive</button>
+  </nav>
+</header>
+
+<main>
+  <section id="start">
+    <div class="board hero">
+      <h1>Satyam Gupta designs AI systems that get built.</h1>
+      <p class="intro">I’m a Solutions Architect for AI and ML at Rapyder Cloud Solutions, based in Gurugram. This city is my work: its landmarks are systems I designed or built.</p>
+      <div class="actions">
+        <a class="btn" href="#studio">Take the tour</a>
+        <button type="button" class="btn alt needs-city" data-drive>Drive it yourself</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="studio">
+    <article class="board">
+      <header class="sign"><h2>Design studio</h2>
+        <dl><div><dt>Enterprise accounts supported</dt><dd>10+</dd></div><div><dt>Years building and designing AI</dt><dd>4+</dd></div></dl></header>
+      <div class="text">
+        <p>Since December 2025 I’ve been a presales architect at Rapyder. A customer brings a problem; I work out whether AI should solve it, then design something a delivery team can build.</p>
+        <ul class="icons">
+          <li><svg><use href="#i-talk"/></svg><span><b>Discovery.</b> I ask what the work looks like today, what data exists and who’ll use the result.</span></li>
+          <li><svg><use href="#i-plan"/></svg><span><b>Architecture.</b> I design agentic AI, RAG, multimodal and ML systems, phased from proof of concept to production.</span></li>
+          <li><svg><use href="#i-lock"/></svg><span><b>Agent security.</b> Agents get separate jobs, their own identities and a gateway for their tools.</span></li>
+          <li><svg><use href="#i-price"/></svg><span><b>Pricing.</b> I estimate the monthly cloud bill before anyone commits to it.</span></li>
+          <li><svg><use href="#i-doc"/></svg><span><b>Scope.</b> I write the solution, testing, risk and effort sections of the statement of work.</span></li>
+        </ul>
+        <p>The accounts span automotive, manufacturing, chemicals, healthcare, financial services and media. Customer names stay private.</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="factory">
+    <article class="board">
+      <header class="sign"><h2>Document factory</h2>
+        <dl><div><dt>Reconciliation automated</dt><dd>87%</dd></div><div><dt>Accuracy</dt><dd>99.4%</dd></div><div><dt>Requests per second</dt><dd>500+</dd></div></dl></header>
+      <div class="text">
+        <p>Financial reconciliation runs on paperwork. At Genpact I designed a pipeline on Azure that reads 500 to 1,200 documents a day and reconciles most of them without help.</p>
+        <p>Azure AI Document Intelligence finds the fields. GPT-4 and GPT-4o extract and validate what’s left. Poor scans are cleaned with OpenCV first, which raised extraction confidence by 30%.</p>
+        <p class="tools">Azure Functions, Container Apps, Document Intelligence, GPT-4o, OpenCV</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="bridge">
+    <article class="board">
+      <header class="sign"><h2>Migration bridge</h2>
+        <dl><div><dt>Faster migrations</dt><dd>6x</dd></div><div><dt>Developer hours saved</dt><dd>2,500+</dd></div><div><dt>Formula accuracy</dt><dd>95%+</dd></div></dl></header>
+      <div class="text">
+        <p>Moving reports from Tableau to Power BI usually means rebuilding each one. I led a small team at Genpact that built agents to carry them across.</p>
+        <p>One set of workflows takes a Tableau report apart. A fine-tuned GPT-4 model translates its calculations to DAX, and a visual classifier picks the matching chart on the other side.</p>
+        <p class="tools">Multi-agent GenAI, fine-tuned GPT-4, Azure AI Hub, Python, DAX, TMDL</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="library">
+    <article class="board">
+      <header class="sign"><h2>Answer library</h2>
+        <dl><div><dt>Routine questions automated</dt><dd>82%</dd></div><div><dt>Factual accuracy</dt><dd>96%</dd></div><div><dt>Time to answer</dt><dd>under 3 s</dd></div></dl></header>
+      <div class="text">
+        <p>HRCompanion answers employees’ policy questions from the policies themselves. It handled over 1,200 conversations a day and cut HR workload by 65%.</p>
+        <p>We scored it against a golden set of questions and had HR audit the answers. Employee satisfaction rose from 3.2 to 4.5 out of 5 in one quarter.</p>
+        <p class="tools">RAG, Azure, golden-set evaluation, sentiment analysis</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="mast">
+    <article class="board">
+      <header class="sign"><h2>Listening mast</h2>
+        <dl><div><dt>Comments read each month</dt><dd>25k+</dd></div><div><dt>Complaints</dt><dd>down 18%</dd></div><div><dt>Customer satisfaction</dt><dd>3.8 to 4.2</dd></div></dl></header>
+      <div class="text">
+        <p>Nobody can read 25,000 customer comments a month. For an e-commerce business, this NLP pipeline sorts them by topic and mood, and raises an alert when delivery, packaging or support goes wrong.</p>
+        <p>It traced 55% of the negative sentiment to three causes, so the team knew where to start.</p>
+        <p class="tools">Python, LDA, K-Means, hybrid sentiment model, Power BI</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="workshop">
+    <article class="board wide">
+      <header class="sign"><h2>Workshop yard</h2><p>Things I build in the open. All of them are on GitHub.</p></header>
+      <div class="text projects">
+        <div class="project feature">
+          <div class="shots"><img src="img/13_admin_overview.jpg" alt="FixNexus AI support console with ticket charts" loading="lazy" width="1000" height="625"><img src="img/04_assistant.jpg" alt="FixNexus AI assistant screen for a customer" loading="lazy" width="1000" height="625"></div>
+          <h3><a href="https://github.com/satyambasil18/OmniNexus">FixNexus AI</a></h3>
+          <p>Point your phone at a broken appliance and talk to it. Gemini Live listens and looks, answers from the right brand’s manual, and books a repair. Built for the Build with Gemini hackathon.</p>
+        </div>
+        <div class="project"><h3><a href="https://satyambasil18.github.io/AI_ML_guide/">AI and ML Master Handbook</a></h3><p>Eight AI platforms explained in plain English, with 162 chapters and 88 interactive labs.</p></div>
+        <div class="project"><h3><a href="https://github.com/satyambasil18/Innodata-AI">TaskForge</a></h3><p>Turns an open-source repository into coding tasks for AI agents and proves each one with eight automated gates.</p></div>
+        <div class="project"><h3><a href="https://github.com/satyambasil18/Presales-ai-skills">Presales AI Skills</a></h3><p>Reusable agent skills for discovery calls, architecture diagrams, AWS pricing and statements of work.</p></div>
+      </div>
+    </article>
+  </section>
+
+  <section id="testsite">
+    <article class="board">
+      <header class="sign"><h2>Test site</h2><p>Take a brief and make the design decisions. The briefs are invented; the trade-offs are real.</p></header>
+      <div class="text briefs"></div>
+    </article>
+  </section>
+
+  <section id="station">
+    <article class="board">
+      <header class="sign"><h2>Career line</h2></header>
+      <div class="text">
+        <ol class="line">
+          <li class="now"><time>Dec 2025 to now</time><b>Solutions Architect, AI/ML</b><span>Rapyder Cloud Solutions</span></li>
+          <li><time>Jul 2025 to Nov 2025</time><b>Lead Consultant</b><span>Genpact</span></li>
+          <li><time>Jul 2022 to Jun 2025</time><b>Consultant</b><span>Genpact</span></li>
+          <li><time>Feb 2022 to Apr 2022</time><b>Project Associate, intern</b><span>IQVIA</span></li>
+          <li><time>Jul 2021 to Oct 2021</time><b>Data Scientist, intern</b><span>Ecom Express</span></li>
+          <li><time>2018 to 2022</time><b>B.Tech, Engineering Physics</b><span>Delhi Technological University, GPA 8.67 of 10</span></li>
+        </ol>
+        <dl class="skills">
+          <div><dt>AI</dt><dd>Agentic AI, RAG, LangChain, prompt engineering, fine-tuning, NLP, voice AI</dd></div>
+          <div><dt>Cloud and data</dt><dd>AWS, Azure, Google Cloud, Databricks, Snowflake, ChromaDB</dd></div>
+          <div><dt>Engineering</dt><dd>Python, SQL, Flask, REST APIs, OpenCV, MLOps</dd></div>
+          <div><dt>Analytics</dt><dd>Power BI, DAX, Tableau, semantic models</dd></div>
+        </dl>
+      </div>
+    </article>
+  </section>
+
+  <section id="lighthouse">
+    <article class="board">
+      <header class="sign"><h2>Building something with AI?</h2></header>
+      <div class="text">
+        <p>I’m happy to talk about agentic AI, RAG, document intelligence, or whether you need any of them. LinkedIn is the quickest way to reach me.</p>
+        <div class="actions"><a class="btn" href="https://www.linkedin.com/in/satyam-gupta-930582137/">Message me on LinkedIn</a><a class="btn alt" href="https://github.com/satyambasil18">See my GitHub</a></div>
+      </div>
+    </article>
+  </section>
+</main>
+
+<nav class="route" aria-label="Stops on the tour">
+  <a href="#start"><span>City</span></a><a href="#studio"><span>Studio</span></a><a href="#factory"><span>Factory</span></a><a href="#bridge"><span>Bridge</span></a><a href="#library"><span>Library</span></a><a href="#mast"><span>Mast</span></a><a href="#workshop"><span>Workshop</span></a><a href="#testsite"><span>Test site</span></a><a href="#station"><span>Career</span></a><a href="#lighthouse"><span>Contact</span></a>
+</nav>
+
+<div class="hud" hidden>
+  <p class="count" role="status"></p>
+  <button type="button" class="btn alt leave">Leave the van</button>
+  <p class="help">Arrow keys or WASD to drive. Follow the yellow marker, then press Enter to deliver.</p>
+  <button type="button" class="btn prompt" hidden></button>
+  <div class="pad" aria-hidden="true">
+    <div><button type="button" tabindex="-1" data-k="left"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" tabindex="-1" data-k="right"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    <div><button type="button" tabindex="-1" data-k="down"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button><button type="button" tabindex="-1" data-k="up"><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg></button></div>
+  </div>
+</div>
+<dialog><button type="button" class="btn dlg-close">Back to the van</button><div class="dlg-body"></div></dialog>
+</body>
+</html>
